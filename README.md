@@ -19,7 +19,7 @@ I plan and review. Agents type. Every change starts with a written plan and clea
 
 ## What I work with
 
-| | |
+| Area | Tools |
 |:--|:--|
 | Languages | JavaScript, TypeScript, Go, SQL |
 | Web and mobile | React, React Native, Next.js, Node.js, Flutter, REST and GraphQL APIs |
