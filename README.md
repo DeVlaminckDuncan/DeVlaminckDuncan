@@ -8,7 +8,6 @@ You can try two of the planning screens as small demos on [duncandevlaminck.be](
 
 - **[Optimus ERP](https://duncandevlaminck.be/projects/optimus-erp-platform/).** I rebuild old FileMaker screens with JavaScript, and turn incoming invoices and order confirmations into ERP data with the OpenAI API.
 - **[M&V Events app](https://duncandevlaminck.be/projects/m-v-events-mobile-app/).** Families scan QR codes at activities, collect points and swap them for rewards. I build it in React Native and TypeScript, and it's on [Google Play](https://play.google.com/store/apps/details?id=be.mvsportevents.app.staging) and the [App Store](https://apps.apple.com/be/app/m-v-events/id1643515246).
-- **[fluxer-bot](https://github.com/fluxer-bot-dev/fluxer-bot).** An open source bot for Fluxer, a community platform that is compatible with Discord. I work on it with others, in TypeScript with Bun and PostgreSQL.
 - **[My portfolio](https://github.com/DeVlaminckDuncan/portfolio).** A static site in Astro and TypeScript, with the code and the rules my coding agents follow.
 
 Most of my work is in private repositories, so you'll find more on [my site](https://duncandevlaminck.be/projects/) than here.
