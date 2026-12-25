@@ -1,34 +1,32 @@
-# Hi there 👋
+# I'm Duncan, a software engineer who ships with AI
 
-I am a mobile-focused Software Developer with expertise in React Native and Flutter. My skills span frontend and backend development, including HTML5, CSS3, JavaScript, TypeScript, Node.js, and various databases. I'm also experienced with Agile, Scrum, Git, and Docker. I'm currently learning ERP development and FileMaker at Team Solutions, while also further developing my knowledge of Flutter.
+I've been building ERP, web and mobile software in Belgium for about five years. Right now I build planning tools and AI automation for Optimus, the ERP platform by Team Solutions.
 
-- 🔭 I'm currently working on multiple projects, like my portfolio website.
-- 🌱 I'm currently learning several web & mobile frameworks like Gatsby, Solid, and Flutter.
-- 📫 How to reach me: <duncandv123@gmail.com>
-- ⚡ Fun fact: I love making mobile apps but don't ask me which library is better, React Native or Flutter 😁 They're both amazing!
+You can try two of the planning screens as small demos on [duncandevlaminck.be](https://duncandevlaminck.be/#planning).
 
-&nbsp;
+## What I'm working on
 
-<picture>
-  <source
-    srcset="https://github-readme-stats.vercel.app/api?username=devlaminckduncan&count_private=true&hide_border=true&show_icons=true&theme=discord_old_blurple"
-    media="(prefers-color-scheme: dark)"
-  />
-  <source
-    srcset="https://github-readme-stats.vercel.app/api?username=devlaminckduncan&count_private=true&hide_border=true&show_icons=true&theme=swift"
-    media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-  />
-  <img align="top" src="https://github-readme-stats.vercel.app/api?username=devlaminckduncan&count_private=true&hide_border=true&show_icons=true&theme=swift" />
-</picture>
+- **[Optimus ERP](https://duncandevlaminck.be/projects/optimus-erp-platform/).** I rebuild old FileMaker screens with JavaScript, and turn incoming invoices and order confirmations into ERP data with the OpenAI API.
+- **[M&V Events app](https://duncandevlaminck.be/projects/m-v-events-mobile-app/).** Families scan QR codes at activities, collect points and swap them for rewards. I build it in React Native and TypeScript, and it's on [Google Play](https://play.google.com/store/apps/details?id=be.mvsportevents.app.staging) and the [App Store](https://apps.apple.com/be/app/m-v-events/id1643515246).
+- **[fluxer-bot](https://github.com/fluxer-bot-dev/fluxer-bot).** An open source bot for Fluxer, a community platform that is compatible with Discord. I work on it with others, in TypeScript with Bun and PostgreSQL.
+- **[My portfolio](https://github.com/DeVlaminckDuncan/portfolio).** A static site in Astro and TypeScript, with the code and the rules my coding agents follow.
 
-<picture>
-  <source
-    srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=devlaminckduncan&count_weight=0.5&size_weight=0.5&hide_border=true&layout=compact&theme=discord_old_blurple"
-    media="(prefers-color-scheme: dark)"
-  />
-  <source
-    srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=devlaminckduncan&count_weight=0.5&size_weight=0.5&hide_border=true&layout=compact&theme=swift"
-    media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-  />
-  <img align="top" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devlaminckduncan&count_weight=0.5&size_weight=0.5&hide_border=true&layout=compact&theme=swift" />
-</picture>
+Most of my work is in private repositories, so you'll find more on [my site](https://duncandevlaminck.be/projects/) than here.
+
+## How I work
+
+I plan and review. Agents type. Every change starts with a written plan and clear rules in `AGENTS.md`. Agents build it, mostly in Claude Code. I read the result, test it, and send it back until it's right.
+
+## What I work with
+
+| | |
+|:--|:--|
+| Languages | JavaScript, TypeScript, Go, SQL |
+| Web and mobile | React, React Native, Next.js, Node.js, Flutter, REST and GraphQL APIs |
+| ERP | FileMaker, and web interfaces that run inside it |
+| Data and hosting | PostgreSQL, Docker, Azure |
+| AI | OpenAI API, JSON schemas, Claude Code, Claude Design, Cursor, Codex, OpenCode |
+
+## Contact
+
+Email me at [duncandv123@gmail.com](mailto:duncandv123@gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/duncandv).
